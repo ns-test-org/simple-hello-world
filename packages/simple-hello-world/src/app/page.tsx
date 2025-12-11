@@ -1,6 +1,6 @@
 export default function Landing() {
   return (
-    <div className="min-h-screen w-full flex items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-100">
+    <div className="min-h-screen w-full flex items-center justify-center bg-orange-500">
       <main className="text-center px-6">
         <h1 className="text-6xl font-bold text-gray-900 mb-4">
           Hello World
@@ -12,4 +12,5 @@ export default function Landing() {
     </div>
   );
 }
+
 
